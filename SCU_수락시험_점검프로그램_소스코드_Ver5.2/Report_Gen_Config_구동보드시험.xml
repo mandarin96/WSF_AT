@@ -1,0 +1,564 @@
+<?xml version='1.0' standalone='yes' ?>
+<LVData xmlns="http://www.ni.com/LVData">
+<Version>13.0</Version>
+<Array>
+<Name>시험 결과 데이터 성적서 매칭 정보(구동보드 시험)</Name>
+<Dimsize>3</Dimsize>
+<Cluster>
+<Name>시험 결과 데이터 정보</Name>
+<NumElts>5</NumElts>
+<String>
+<Name>시험항목 명</Name>
+<Val>C-BIT 시험</Val>
+</String>
+<Cluster>
+<Name>합격/불합격 좌표</Name>
+<NumElts>3</NumElts>
+<I32>
+<Name>엑셀의 X축 인덱스</Name>
+<Val>9</Val>
+</I32>
+<I32>
+<Name>엑셀의 Y축 인덱스</Name>
+<Val>5</Val>
+</I32>
+<Boolean>
+<Name>성적서에 출력</Name>
+<Val>1</Val>
+</Boolean>
+</Cluster>
+<Array>
+<Name>시험 결과 데이터 정보입력 배열 </Name>
+<Dimsize>2</Dimsize>
+<Cluster>
+<Name>시험 결과 데이터 정보</Name>
+<NumElts>6</NumElts>
+<String>
+<Name>데이터 명</Name>
+<Val>C-BIT 판정__MCBb_제거</Val>
+</String>
+<EW>
+<Name>데이터 단위</Name>
+<Choice>[sec]</Choice>
+<Choice>[km/h]</Choice>
+<Choice>[%]</Choice>
+<Choice>[mm]</Choice>
+<Choice>[Deg]</Choice>
+<Choice>기타</Choice>
+<Choice>[VDC]</Choice>
+<Choice>[mm/s]</Choice>
+<Choice>[Hz]</Choice>
+<Choice>SteeringEgageStatus</Choice>
+<Choice>LandingStatus</Choice>
+<Choice>BIT Value[Bool]</Choice>
+<Val>11</Val>
+</EW>
+<Cluster>
+<Name>데이터 좌표</Name>
+<NumElts>2</NumElts>
+<I32>
+<Name>엑셀의 X축 인덱스</Name>
+<Val>7</Val>
+</I32>
+<I32>
+<Name>엑셀의 Y축 인덱스</Name>
+<Val>5</Val>
+</I32>
+</Cluster>
+<DBL>
+<Name>시험결과</Name>
+<Val>0.00000000000000</Val>
+</DBL>
+<String>
+<Name>판정결과</Name>
+<Val></Val>
+</String>
+<Cluster>
+<Name>합불정보 속성</Name>
+<NumElts>2</NumElts>
+<Cluster>
+<Name>합불 좌표</Name>
+<NumElts>2</NumElts>
+<I32>
+<Name>엑셀의 X축 인덱스</Name>
+<Val>12800</Val>
+</I32>
+<I32>
+<Name>엑셀의 Y축 인덱스</Name>
+<Val>20</Val>
+</I32>
+</Cluster>
+<Boolean>
+<Name>성적서에 출력</Name>
+<Val>0</Val>
+</Boolean>
+</Cluster>
+</Cluster>
+<Cluster>
+<Name>시험 결과 데이터 정보</Name>
+<NumElts>6</NumElts>
+<String>
+<Name>데이터 명</Name>
+<Val>C-BIT J1 제거 판정_MCBb_제거</Val>
+</String>
+<EW>
+<Name>데이터 단위</Name>
+<Choice>[sec]</Choice>
+<Choice>[km/h]</Choice>
+<Choice>[%]</Choice>
+<Choice>[mm]</Choice>
+<Choice>[Deg]</Choice>
+<Choice>기타</Choice>
+<Choice>[VDC]</Choice>
+<Choice>[mm/s]</Choice>
+<Choice>[Hz]</Choice>
+<Choice>SteeringEgageStatus</Choice>
+<Choice>LandingStatus</Choice>
+<Choice>BIT Value[Bool]</Choice>
+<Val>11</Val>
+</EW>
+<Cluster>
+<Name>데이터 좌표</Name>
+<NumElts>2</NumElts>
+<I32>
+<Name>엑셀의 X축 인덱스</Name>
+<Val>7</Val>
+</I32>
+<I32>
+<Name>엑셀의 Y축 인덱스</Name>
+<Val>11</Val>
+</I32>
+</Cluster>
+<DBL>
+<Name>시험결과</Name>
+<Val>0.00000000000000</Val>
+</DBL>
+<String>
+<Name>판정결과</Name>
+<Val></Val>
+</String>
+<Cluster>
+<Name>합불정보 속성</Name>
+<NumElts>2</NumElts>
+<Cluster>
+<Name>합불 좌표</Name>
+<NumElts>2</NumElts>
+<I32>
+<Name>엑셀의 X축 인덱스</Name>
+<Val>12800</Val>
+</I32>
+<I32>
+<Name>엑셀의 Y축 인덱스</Name>
+<Val>20</Val>
+</I32>
+</Cluster>
+<Boolean>
+<Name>성적서에 출력</Name>
+<Val>0</Val>
+</Boolean>
+</Cluster>
+</Cluster>
+</Array>
+<String>
+<Name>판정결과</Name>
+<Val></Val>
+</String>
+<I32>
+<Name>엑셀의 Page 인덱스</Name>
+<Val>1</Val>
+</I32>
+</Cluster>
+<Cluster>
+<Name>시험 결과 데이터 정보</Name>
+<NumElts>5</NumElts>
+<String>
+<Name>시험항목 명</Name>
+<Val>스텝 시험</Val>
+</String>
+<Cluster>
+<Name>합격/불합격 좌표</Name>
+<NumElts>3</NumElts>
+<I32>
+<Name>엑셀의 X축 인덱스</Name>
+<Val>12800</Val>
+</I32>
+<I32>
+<Name>엑셀의 Y축 인덱스</Name>
+<Val>20</Val>
+</I32>
+<Boolean>
+<Name>성적서에 출력</Name>
+<Val>0</Val>
+</Boolean>
+</Cluster>
+<Array>
+<Name>시험 결과 데이터 정보입력 배열 </Name>
+<Dimsize>4</Dimsize>
+<Cluster>
+<Name>시험 결과 데이터 정보</Name>
+<NumElts>6</NumElts>
+<String>
+<Name>데이터 명</Name>
+<Val>정격속도_스텝응답시험_결과분석(TJ 점검모드)</Val>
+</String>
+<EW>
+<Name>데이터 단위</Name>
+<Choice>[sec]</Choice>
+<Choice>[km/h]</Choice>
+<Choice>[%]</Choice>
+<Choice>[mm]</Choice>
+<Choice>[Deg]</Choice>
+<Choice>기타</Choice>
+<Choice>[VDC]</Choice>
+<Choice>[mm/s]</Choice>
+<Choice>[Hz]</Choice>
+<Choice>SteeringEgageStatus</Choice>
+<Choice>LandingStatus</Choice>
+<Choice>BIT Value[Bool]</Choice>
+<Val>7</Val>
+</EW>
+<Cluster>
+<Name>데이터 좌표</Name>
+<NumElts>2</NumElts>
+<I32>
+<Name>엑셀의 X축 인덱스</Name>
+<Val>7</Val>
+</I32>
+<I32>
+<Name>엑셀의 Y축 인덱스</Name>
+<Val>21</Val>
+</I32>
+</Cluster>
+<DBL>
+<Name>시험결과</Name>
+<Val>0.00000000000000</Val>
+</DBL>
+<String>
+<Name>판정결과</Name>
+<Val></Val>
+</String>
+<Cluster>
+<Name>합불정보 속성</Name>
+<NumElts>2</NumElts>
+<Cluster>
+<Name>합불 좌표</Name>
+<NumElts>2</NumElts>
+<I32>
+<Name>엑셀의 X축 인덱스</Name>
+<Val>9</Val>
+</I32>
+<I32>
+<Name>엑셀의 Y축 인덱스</Name>
+<Val>21</Val>
+</I32>
+</Cluster>
+<Boolean>
+<Name>성적서에 출력</Name>
+<Val>1</Val>
+</Boolean>
+</Cluster>
+</Cluster>
+<Cluster>
+<Name>시험 결과 데이터 정보</Name>
+<NumElts>6</NumElts>
+<String>
+<Name>데이터 명</Name>
+<Val>오버슈트_스텝응답시험_결과분석(TJ 점검모드)</Val>
+</String>
+<EW>
+<Name>데이터 단위</Name>
+<Choice>[sec]</Choice>
+<Choice>[km/h]</Choice>
+<Choice>[%]</Choice>
+<Choice>[mm]</Choice>
+<Choice>[Deg]</Choice>
+<Choice>기타</Choice>
+<Choice>[VDC]</Choice>
+<Choice>[mm/s]</Choice>
+<Choice>[Hz]</Choice>
+<Choice>SteeringEgageStatus</Choice>
+<Choice>LandingStatus</Choice>
+<Choice>BIT Value[Bool]</Choice>
+<Val>3</Val>
+</EW>
+<Cluster>
+<Name>데이터 좌표</Name>
+<NumElts>2</NumElts>
+<I32>
+<Name>엑셀의 X축 인덱스</Name>
+<Val>7</Val>
+</I32>
+<I32>
+<Name>엑셀의 Y축 인덱스</Name>
+<Val>31</Val>
+</I32>
+</Cluster>
+<DBL>
+<Name>시험결과</Name>
+<Val>0.00000000000000</Val>
+</DBL>
+<String>
+<Name>판정결과</Name>
+<Val></Val>
+</String>
+<Cluster>
+<Name>합불정보 속성</Name>
+<NumElts>2</NumElts>
+<Cluster>
+<Name>합불 좌표</Name>
+<NumElts>2</NumElts>
+<I32>
+<Name>엑셀의 X축 인덱스</Name>
+<Val>9</Val>
+</I32>
+<I32>
+<Name>엑셀의 Y축 인덱스</Name>
+<Val>31</Val>
+</I32>
+</Cluster>
+<Boolean>
+<Name>성적서에 출력</Name>
+<Val>1</Val>
+</Boolean>
+</Cluster>
+</Cluster>
+<Cluster>
+<Name>시험 결과 데이터 정보</Name>
+<NumElts>6</NumElts>
+<String>
+<Name>데이터 명</Name>
+<Val>정상상태 오차_스텝응답시험_결과분석(TJ 점검모드)</Val>
+</String>
+<EW>
+<Name>데이터 단위</Name>
+<Choice>[sec]</Choice>
+<Choice>[km/h]</Choice>
+<Choice>[%]</Choice>
+<Choice>[mm]</Choice>
+<Choice>[Deg]</Choice>
+<Choice>기타</Choice>
+<Choice>[VDC]</Choice>
+<Choice>[mm/s]</Choice>
+<Choice>[Hz]</Choice>
+<Choice>SteeringEgageStatus</Choice>
+<Choice>LandingStatus</Choice>
+<Choice>BIT Value[Bool]</Choice>
+<Val>3</Val>
+</EW>
+<Cluster>
+<Name>데이터 좌표</Name>
+<NumElts>2</NumElts>
+<I32>
+<Name>엑셀의 X축 인덱스</Name>
+<Val>7</Val>
+</I32>
+<I32>
+<Name>엑셀의 Y축 인덱스</Name>
+<Val>26</Val>
+</I32>
+</Cluster>
+<DBL>
+<Name>시험결과</Name>
+<Val>0.00000000000000</Val>
+</DBL>
+<String>
+<Name>판정결과</Name>
+<Val></Val>
+</String>
+<Cluster>
+<Name>합불정보 속성</Name>
+<NumElts>2</NumElts>
+<Cluster>
+<Name>합불 좌표</Name>
+<NumElts>2</NumElts>
+<I32>
+<Name>엑셀의 X축 인덱스</Name>
+<Val>9</Val>
+</I32>
+<I32>
+<Name>엑셀의 Y축 인덱스</Name>
+<Val>26</Val>
+</I32>
+</Cluster>
+<Boolean>
+<Name>성적서에 출력</Name>
+<Val>1</Val>
+</Boolean>
+</Cluster>
+</Cluster>
+<Cluster>
+<Name>시험 결과 데이터 정보</Name>
+<NumElts>6</NumElts>
+<String>
+<Name>데이터 명</Name>
+<Val>정착시간_스텝응답시험_결과분석(TJ 점검모드)</Val>
+</String>
+<EW>
+<Name>데이터 단위</Name>
+<Choice>[sec]</Choice>
+<Choice>[km/h]</Choice>
+<Choice>[%]</Choice>
+<Choice>[mm]</Choice>
+<Choice>[Deg]</Choice>
+<Choice>기타</Choice>
+<Choice>[VDC]</Choice>
+<Choice>[mm/s]</Choice>
+<Choice>[Hz]</Choice>
+<Choice>SteeringEgageStatus</Choice>
+<Choice>LandingStatus</Choice>
+<Choice>BIT Value[Bool]</Choice>
+<Val>0</Val>
+</EW>
+<Cluster>
+<Name>데이터 좌표</Name>
+<NumElts>2</NumElts>
+<I32>
+<Name>엑셀의 X축 인덱스</Name>
+<Val>7</Val>
+</I32>
+<I32>
+<Name>엑셀의 Y축 인덱스</Name>
+<Val>36</Val>
+</I32>
+</Cluster>
+<DBL>
+<Name>시험결과</Name>
+<Val>0.00000000000000</Val>
+</DBL>
+<String>
+<Name>판정결과</Name>
+<Val></Val>
+</String>
+<Cluster>
+<Name>합불정보 속성</Name>
+<NumElts>2</NumElts>
+<Cluster>
+<Name>합불 좌표</Name>
+<NumElts>2</NumElts>
+<I32>
+<Name>엑셀의 X축 인덱스</Name>
+<Val>9</Val>
+</I32>
+<I32>
+<Name>엑셀의 Y축 인덱스</Name>
+<Val>36</Val>
+</I32>
+</Cluster>
+<Boolean>
+<Name>성적서에 출력</Name>
+<Val>1</Val>
+</Boolean>
+</Cluster>
+</Cluster>
+</Array>
+<String>
+<Name>판정결과</Name>
+<Val></Val>
+</String>
+<I32>
+<Name>엑셀의 Page 인덱스</Name>
+<Val>1</Val>
+</I32>
+</Cluster>
+<Cluster>
+<Name>시험 결과 데이터 정보</Name>
+<NumElts>5</NumElts>
+<String>
+<Name>시험항목 명</Name>
+<Val>주파수 응답 시험</Val>
+</String>
+<Cluster>
+<Name>합격/불합격 좌표</Name>
+<NumElts>3</NumElts>
+<I32>
+<Name>엑셀의 X축 인덱스</Name>
+<Val>9</Val>
+</I32>
+<I32>
+<Name>엑셀의 Y축 인덱스</Name>
+<Val>41</Val>
+</I32>
+<Boolean>
+<Name>성적서에 출력</Name>
+<Val>1</Val>
+</Boolean>
+</Cluster>
+<Array>
+<Name>시험 결과 데이터 정보입력 배열 </Name>
+<Dimsize>1</Dimsize>
+<Cluster>
+<Name>시험 결과 데이터 정보</Name>
+<NumElts>6</NumElts>
+<String>
+<Name>데이터 명</Name>
+<Val>주파수응답시험_결과분석(TJ 점검모드)</Val>
+</String>
+<EW>
+<Name>데이터 단위</Name>
+<Choice>[sec]</Choice>
+<Choice>[km/h]</Choice>
+<Choice>[%]</Choice>
+<Choice>[mm]</Choice>
+<Choice>[Deg]</Choice>
+<Choice>기타</Choice>
+<Choice>[VDC]</Choice>
+<Choice>[mm/s]</Choice>
+<Choice>[Hz]</Choice>
+<Choice>SteeringEgageStatus</Choice>
+<Choice>LandingStatus</Choice>
+<Choice>BIT Value[Bool]</Choice>
+<Val>8</Val>
+</EW>
+<Cluster>
+<Name>데이터 좌표</Name>
+<NumElts>2</NumElts>
+<I32>
+<Name>엑셀의 X축 인덱스</Name>
+<Val>7</Val>
+</I32>
+<I32>
+<Name>엑셀의 Y축 인덱스</Name>
+<Val>41</Val>
+</I32>
+</Cluster>
+<DBL>
+<Name>시험결과</Name>
+<Val>0.00000000000000</Val>
+</DBL>
+<String>
+<Name>판정결과</Name>
+<Val></Val>
+</String>
+<Cluster>
+<Name>합불정보 속성</Name>
+<NumElts>2</NumElts>
+<Cluster>
+<Name>합불 좌표</Name>
+<NumElts>2</NumElts>
+<I32>
+<Name>엑셀의 X축 인덱스</Name>
+<Val>12800</Val>
+</I32>
+<I32>
+<Name>엑셀의 Y축 인덱스</Name>
+<Val>41</Val>
+</I32>
+</Cluster>
+<Boolean>
+<Name>성적서에 출력</Name>
+<Val>0</Val>
+</Boolean>
+</Cluster>
+</Cluster>
+</Array>
+<String>
+<Name>판정결과</Name>
+<Val></Val>
+</String>
+<I32>
+<Name>엑셀의 Page 인덱스</Name>
+<Val>1</Val>
+</I32>
+</Cluster>
+</Array>
+</LVData>

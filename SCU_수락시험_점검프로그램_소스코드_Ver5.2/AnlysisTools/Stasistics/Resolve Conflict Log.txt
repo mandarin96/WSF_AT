@@ -1,0 +1,3 @@
+Noise Statistics.vi
+	C:\Program Files (x86)\National Instruments\LabVIEW 2013\examples\Mathematics\Probability and Statistics\Noise Statistics.vi
+	D:\___LSCU\2. LABVIEW\FINAL\SP5_LSCU_TEST_UNIT_V1.0.1_2POLE 신호표시 추가\SP5_LSCU_TEST_UNIT_V01\AnlysisTools\Stasistics\Noise Statistics.vi

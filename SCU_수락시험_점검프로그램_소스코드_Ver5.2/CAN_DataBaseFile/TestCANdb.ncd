@@ -1,0 +1,2001 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<nican_config version="2.0">
+<min_version nican="2.2"></min_version>
+<saved>5/8/2014,17:17</saved>
+<message name="HCU_PDU">
+<id extended="0">465</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>1</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="Hcu2PduPwrCnsLimCmd">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="8" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="2.550000e+002" min="0.000000e+000" default="0.000000e+000" unit="kW"/>
+<comment></comment>
+</channel>
+</message>
+<message name="HCU_BMS">
+<id extended="0">433</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>1</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="hcu_bms_rsv">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="7" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="0.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="Hcu2BmsHvMaiRlyCmd">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="HCU_MCU2">
+<id extended="0">418</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>5</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="Hcu2Mcu2SpdCmd">
+<conflicts>0</conflicts>
+<bitfield start="24" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="-3.276800e+004" max="3.276700e+004" min="-3.276800e+004" default="0.000000e+000" unit="rpm"/>
+<comment></comment>
+</channel>
+<channel name="Hcu2Mcu2TqCmd">
+<conflicts>0</conflicts>
+<bitfield start="8" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-001" offset="-3.276800e+003" max="3.276700e+003" min="-3.276800e+003" default="0.000000e+000" unit="Nm"/>
+<comment></comment>
+</channel>
+<channel name="hcu_mcu2_rsv_1">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="7" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="0.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="Hcu2Mcu2CtrlModCmd">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="HCU_MCU1">
+<id extended="0">417</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>5</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="Hcu2Mcu1SpdCmd">
+<conflicts>0</conflicts>
+<bitfield start="24" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="-3.276800e+004" max="3.276700e+004" min="-3.276800e+004" default="0.000000e+000" unit="rpm"/>
+<comment></comment>
+</channel>
+<channel name="Hcu2Mcu1TqCmd">
+<conflicts>0</conflicts>
+<bitfield start="8" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-001" offset="-3.276800e+003" max="3.276700e+003" min="-3.276800e+003" default="0.000000e+000" unit="Nm"/>
+<comment></comment>
+</channel>
+<channel name="hcu_mcu1_rsv_1">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="7" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="0.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="Hcu2mcu1CtrlModCmd">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="HCU_GCU">
+<id extended="0">289</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>7</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="Hcu2GcuSpdCmd">
+<conflicts>0</conflicts>
+<bitfield start="40" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-001" offset="0.000000e+000" max="6.553500e+003" min="0.000000e+000" default="0.000000e+000" unit="rpm"/>
+<comment></comment>
+</channel>
+<channel name="Hcu2GcuTqCmd">
+<conflicts>0</conflicts>
+<bitfield start="24" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-002" offset="0.000000e+000" max="6.553500e+002" min="0.000000e+000" default="0.000000e+000" unit="Nm"/>
+<comment></comment>
+</channel>
+<channel name="Hcu2GcuPwrCmd">
+<conflicts>0</conflicts>
+<bitfield start="8" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-002" offset="0.000000e+000" max="6.553500e+002" min="0.000000e+000" default="0.000000e+000" unit="Kw"/>
+<comment></comment>
+</channel>
+<channel name="hcu_gcu_rsv">
+<conflicts>0</conflicts>
+<bitfield start="2" bits="6" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="0.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="Hcu2GcuCtrlModCmd">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="Hcu2GcuEngStrtCmd">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="HCU_ALL2">
+<id extended="0">282</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>1</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="Hcu2PduOperCmd">
+<conflicts>0</conflicts>
+<bitfield start="5" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="hcu_all2_rsv">
+<conflicts>0</conflicts>
+<bitfield start="6" bits="2" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="0.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="Hcu2HdcOperCmd">
+<conflicts>0</conflicts>
+<bitfield start="4" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="Hcu2LdcOperCmd">
+<conflicts>0</conflicts>
+<bitfield start="3" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="Hcu2Mcu2OperCmd">
+<conflicts>0</conflicts>
+<bitfield start="2" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="Hcu2Mcu1OperCmd">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="Hcu2GcuOperCmd">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="HCU_ALL1">
+<id extended="0">273</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>1</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="hcu_all1_rsv">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="7" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="0.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HcuCanTrsmCmd">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="LDC4">
+<id extended="0">1430</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>1</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="ldc_hcu4_rsv">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="7" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="0.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="LdcCanTrsmSts">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="LDC3">
+<id extended="0">1428</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>1</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="ldc_hcu3_rsv">
+<conflicts>0</conflicts>
+<bitfield start="3" bits="5" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="0.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="LdcFaultSts">
+<conflicts>0</conflicts>
+<bitfield start="2" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="LdcWarnSts">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="LdcOperSts">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="LDC2">
+<id extended="0">1426</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>6</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="LdcTmp">
+<conflicts>0</conflicts>
+<bitfield start="40" bits="8" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="-1.280000e+002" max="1.270000e+002" min="-1.280000e+002" default="0.000000e+000" unit="C"/>
+<comment></comment>
+</channel>
+<channel name="LdcOutCrntAct">
+<conflicts>0</conflicts>
+<bitfield start="32" bits="8" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="2.100000e+002" min="0.000000e+000" default="0.000000e+000" unit="A"/>
+<comment></comment>
+</channel>
+<channel name="LdcOutVltgAct">
+<conflicts>0</conflicts>
+<bitfield start="24" bits="8" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="3.600000e+001" min="0.000000e+000" default="0.000000e+000" unit="V"/>
+<comment></comment>
+</channel>
+<channel name="LdcInpCrntAct">
+<conflicts>0</conflicts>
+<bitfield start="16" bits="8" order="0" type="1"/>
+<linear_scaling factor="1.000000e-001" offset="0.000000e+000" max="1.200000e+001" min="0.000000e+000" default="0.000000e+000" unit="A"/>
+<comment></comment>
+</channel>
+<channel name="LdcInpVltgAct">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-001" offset="0.000000e+000" max="1.000000e+003" min="0.000000e+000" default="0.000000e+000" unit="V"/>
+<comment></comment>
+</channel>
+</message>
+<message name="LDC1">
+<id extended="0">1424</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>2</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="LdcOvrTmpWarning">
+<conflicts>0</conflicts>
+<bitfield start="13" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="LdcOutOvrCrntWarning">
+<conflicts>0</conflicts>
+<bitfield start="12" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="LdcInpOvrCrntWarning">
+<conflicts>0</conflicts>
+<bitfield start="11" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="LdcInpOvrVltgWarning">
+<conflicts>0</conflicts>
+<bitfield start="10" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="LdcInpUndrVltgWarning">
+<conflicts>0</conflicts>
+<bitfield start="9" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="LdcOutUndrVltgFault">
+<conflicts>0</conflicts>
+<bitfield start="8" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="LdcSensFault">
+<conflicts>0</conflicts>
+<bitfield start="7" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="LdcPrcsFault">
+<conflicts>0</conflicts>
+<bitfield start="6" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="LdcOvrTmpFault">
+<conflicts>0</conflicts>
+<bitfield start="5" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="LdcOutOvrVltgFault">
+<conflicts>0</conflicts>
+<bitfield start="4" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="LdcOutOvrCrntFault">
+<conflicts>0</conflicts>
+<bitfield start="3" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="LdcInpOvrCrntFault">
+<conflicts>0</conflicts>
+<bitfield start="2" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="LdcInpOvrVltgFault">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="LdcInpUndrVltgFault">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="HDC4">
+<id extended="0">1431</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>1</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="hdc_hcu4_rsv">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="7" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="0.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HdcCanTrsmSts">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="HDC3">
+<id extended="0">1429</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>1</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="hdc_hcu3_rsv">
+<conflicts>0</conflicts>
+<bitfield start="3" bits="5" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="0.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HdcFaultSts">
+<conflicts>0</conflicts>
+<bitfield start="2" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HdcWarnSts">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HdcOperSts">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="HDC2">
+<id extended="0">1427</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>6</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="HdcTmp">
+<conflicts>0</conflicts>
+<bitfield start="40" bits="8" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="-1.280000e+002" max="1.270000e+002" min="-1.280000e+002" default="0.000000e+000" unit="C"/>
+<comment></comment>
+</channel>
+<channel name="HdcOutCrntAct">
+<conflicts>0</conflicts>
+<bitfield start="32" bits="8" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.700000e+001" min="0.000000e+000" default="0.000000e+000" unit="A"/>
+<comment></comment>
+</channel>
+<channel name="HdcOutVltgAct">
+<conflicts>0</conflicts>
+<bitfield start="24" bits="8" order="0" type="1"/>
+<linear_scaling factor="1.000000e+001" offset="0.000000e+000" max="4.000000e+002" min="0.000000e+000" default="0.000000e+000" unit="V"/>
+<comment></comment>
+</channel>
+<channel name="HdcInpCrntAct">
+<conflicts>0</conflicts>
+<bitfield start="16" bits="8" order="0" type="1"/>
+<linear_scaling factor="1.000000e-001" offset="0.000000e+000" max="1.400000e+001" min="0.000000e+000" default="0.000000e+000" unit="A"/>
+<comment></comment>
+</channel>
+<channel name="HdcInpVltgAct">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-001" offset="0.000000e+000" max="1.000000e+003" min="0.000000e+000" default="0.000000e+000" unit="V"/>
+<comment></comment>
+</channel>
+</message>
+<message name="HDC1">
+<id extended="0">1425</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>2</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="HdcOvrTmpWarning">
+<conflicts>0</conflicts>
+<bitfield start="13" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HdcOutOvrCrntWarning">
+<conflicts>0</conflicts>
+<bitfield start="12" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HdcInpOvrCrntWarning">
+<conflicts>0</conflicts>
+<bitfield start="11" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HdcInpOvrVltgWarning">
+<conflicts>0</conflicts>
+<bitfield start="10" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HdcInpUndrVltgWarning">
+<conflicts>0</conflicts>
+<bitfield start="9" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HdcSensFault">
+<conflicts>0</conflicts>
+<bitfield start="7" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HdcPrcsFault">
+<conflicts>0</conflicts>
+<bitfield start="6" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HdcOvrTmpFault">
+<conflicts>0</conflicts>
+<bitfield start="5" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HdcOutOvrVltgFault">
+<conflicts>0</conflicts>
+<bitfield start="4" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HdcOutOvrCrntFault">
+<conflicts>0</conflicts>
+<bitfield start="3" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HdcInpOvrCrntFault">
+<conflicts>0</conflicts>
+<bitfield start="2" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HdcInpOvrVltgFault">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HdcInpUndrVltgFault">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="GCU6">
+<id extended="0">1317</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>3</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="EngBrdUndrVltgFault">
+<conflicts>0</conflicts>
+<bitfield start="18" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="GcuIgbtFault">
+<conflicts>0</conflicts>
+<bitfield start="17" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="GcuOvrCrntFault">
+<conflicts>0</conflicts>
+<bitfield start="16" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="GcuOvrTmpFault">
+<conflicts>0</conflicts>
+<bitfield start="15" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="GenOvrTmpFault">
+<conflicts>0</conflicts>
+<bitfield start="14" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="GcuHcuCanFault">
+<conflicts>0</conflicts>
+<bitfield start="13" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="GcuEcuCanFault">
+<conflicts>0</conflicts>
+<bitfield start="12" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="GcuInpOvrVltgFault">
+<conflicts>0</conflicts>
+<bitfield start="11" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="GcuInpUndrVltgFault">
+<conflicts>0</conflicts>
+<bitfield start="10" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="GcuBrdOvrVltgFault">
+<conflicts>0</conflicts>
+<bitfield start="9" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="GcuBrdUndrVltgFault">
+<conflicts>0</conflicts>
+<bitfield start="8" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="gcu_hcu6_rsv_1">
+<conflicts>0</conflicts>
+<bitfield start="6" bits="2" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="GcuOvrTmpWarn">
+<conflicts>0</conflicts>
+<bitfield start="5" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="GenOvrTmpWarn">
+<conflicts>0</conflicts>
+<bitfield start="4" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="GcuInpOvrVltgWarn">
+<conflicts>0</conflicts>
+<bitfield start="3" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="GcuInpUndrVltgWarn">
+<conflicts>0</conflicts>
+<bitfield start="2" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="GcuBrdOvrVltgWarn">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="GcuBrdUndrVltgWarn">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="GCU5">
+<id extended="0">1316</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>8</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="GenPwrLim">
+<conflicts>0</conflicts>
+<bitfield start="48" bits="8" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="2.550000e+002" min="0.000000e+000" default="0.000000e+000" unit="kW"/>
+<comment></comment>
+</channel>
+<channel name="GenGenTqLim">
+<conflicts>0</conflicts>
+<bitfield start="32" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-002" offset="0.000000e+000" max="6.553500e+002" min="0.000000e+000" default="0.000000e+000" unit="Nm"/>
+<comment></comment>
+</channel>
+<channel name="GenMotTqLim">
+<conflicts>0</conflicts>
+<bitfield start="16" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-002" offset="0.000000e+000" max="6.553500e+002" min="0.000000e+000" default="0.000000e+000" unit="Nm"/>
+<comment></comment>
+</channel>
+<channel name="GenTmp">
+<conflicts>0</conflicts>
+<bitfield start="8" bits="8" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="-4.000000e+001" max="2.150000e+002" min="-4.000000e+001" default="0.000000e+000" unit="C"/>
+<comment></comment>
+</channel>
+<channel name="GcuTmp">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="8" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="-4.000000e+001" max="2.150000e+002" min="-4.000000e+001" default="0.000000e+000" unit="C"/>
+<comment></comment>
+</channel>
+</message>
+<message name="GCU4">
+<id extended="0">659</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>5</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="GcuPwrAct">
+<conflicts>0</conflicts>
+<bitfield start="32" bits="8" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="2.550000e+002" min="0.000000e+000" default="0.000000e+000" unit="Kw"/>
+<comment></comment>
+</channel>
+<channel name="GcuVltgAct">
+<conflicts>0</conflicts>
+<bitfield start="16" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-001" offset="0.000000e+000" max="6.553500e+003" min="0.000000e+000" default="0.000000e+000" unit="V"/>
+<comment></comment>
+</channel>
+<channel name="GenSpdAct">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-001" offset="0.000000e+000" max="6.553500e+003" min="0.000000e+000" default="0.000000e+000" unit="rpm"/>
+<comment></comment>
+</channel>
+</message>
+<message name="GCU3">
+<id extended="0">1349</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>4</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="EngGlowSts">
+<conflicts>0</conflicts>
+<bitfield start="27" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="0.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="EngSts">
+<conflicts>0</conflicts>
+<bitfield start="24" bits="3" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="7.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="EngFuelCns">
+<conflicts>0</conflicts>
+<bitfield start="8" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.280000e-001" offset="0.000000e+000" max="8.388480e+003" min="0.000000e+000" default="0.000000e+000" unit="ul"/>
+<comment></comment>
+</channel>
+<channel name="EngCoolTmp">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="8" order="0" type="1"/>
+<linear_scaling factor="7.500000e-001" offset="-4.800000e+001" max="1.422500e+002" min="-4.800000e+001" default="0.000000e+000" unit="C"/>
+<comment></comment>
+</channel>
+</message>
+<message name="GCU2">
+<id extended="0">1347</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>1</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="gcu_hcu2_rsv">
+<conflicts>0</conflicts>
+<bitfield start="3" bits="5" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="0.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="GcuFaultSts">
+<conflicts>0</conflicts>
+<bitfield start="2" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="GcuWarnSts">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="GcuOperSts">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="GCU1">
+<id extended="0">1346</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>1</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="gcu_hcu1_rsv">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="7" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="0.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="GcuCanTrsmSts">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="PDUCANStatus">
+<id extended="0">1827</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>1</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="pdu_hcu_rsv_4">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="7" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="0.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="PduCanTrsmSts">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="PDUFaultReport">
+<id extended="0">1826</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>2</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="pdu_hcu_rsv_3">
+<conflicts>0</conflicts>
+<bitfield start="13" bits="3" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="0.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="PduPwrCnsWarn">
+<conflicts>0</conflicts>
+<bitfield start="12" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="PduDcOvrVltgWarn">
+<conflicts>0</conflicts>
+<bitfield start="11" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="PduDcOvrCrntWarn">
+<conflicts>0</conflicts>
+<bitfield start="10" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="PduAcOvrCrntWarn">
+<conflicts>0</conflicts>
+<bitfield start="9" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="PduOvrTmpWarn">
+<conflicts>0</conflicts>
+<bitfield start="8" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="pdu_hcu_rsv_2">
+<conflicts>0</conflicts>
+<bitfield start="5" bits="3" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="0.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="PduDcOvrVltgFault">
+<conflicts>0</conflicts>
+<bitfield start="4" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="PduDcOvrCrntFault">
+<conflicts>0</conflicts>
+<bitfield start="3" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="PduAcOvrCrntFault">
+<conflicts>0</conflicts>
+<bitfield start="2" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="PduArmShrtFault">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="PduOvrTmpFault">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="PDUPowerReport">
+<id extended="0">1825</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>4</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="PduInpCrntAct">
+<conflicts>0</conflicts>
+<bitfield start="16" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-001" offset="0.000000e+000" max="6.553500e+003" min="0.000000e+000" default="0.000000e+000" unit="A"/>
+<comment></comment>
+</channel>
+<channel name="PduPwrCns">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-001" offset="0.000000e+000" max="6.553500e+003" min="0.000000e+000" default="0.000000e+000" unit="kW"/>
+<comment></comment>
+</channel>
+</message>
+<message name="PDUStateReport">
+<id extended="0">1824</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>1</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="pdu_hcu_rsv_1">
+<conflicts>0</conflicts>
+<bitfield start="3" bits="5" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="0.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="PduFaultSts">
+<conflicts>0</conflicts>
+<bitfield start="2" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="PduWarnSts">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="PduOperSts">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="MCUMotor2Temperature">
+<id extended="0">1804</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>4</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="Mcu2Tmp">
+<conflicts>0</conflicts>
+<bitfield start="16" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="-3.276800e+004" max="3.276700e+004" min="-3.276800e+004" default="0.000000e+000" unit="C"/>
+<comment></comment>
+</channel>
+<channel name="ReMotTmp">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="-3.276800e+004" max="3.276700e+004" min="-3.276800e+004" default="0.000000e+000" unit="C"/>
+<comment></comment>
+</channel>
+</message>
+<message name="Motor2TorqueReport">
+<id extended="0">1799</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>8</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="Mcu2InpCrnt">
+<conflicts>0</conflicts>
+<bitfield start="48" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-001" offset="-3.276800e+003" max="3.276800e+003" min="-3.276800e+003" default="0.000000e+000" unit="A"/>
+<comment></comment>
+</channel>
+<channel name="Mcu2InpVltg">
+<conflicts>0</conflicts>
+<bitfield start="32" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-001" offset="0.000000e+000" max="6.553500e+003" min="0.000000e+000" default="0.000000e+000" unit="V"/>
+<comment></comment>
+</channel>
+<channel name="ReMotGenTqLim">
+<conflicts>0</conflicts>
+<bitfield start="16" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-001" offset="-3.276800e+003" max="3.276700e+003" min="-3.276800e+003" default="0.000000e+000" unit="Nm"/>
+<comment></comment>
+</channel>
+<channel name="ReMotMotTqLim">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-001" offset="-3.276800e+003" max="3.276700e+003" min="-3.276800e+003" default="0.000000e+000" unit="Nm"/>
+<comment></comment>
+</channel>
+</message>
+<message name="MCUMotor2FaultReport">
+<id extended="0">1802</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>2</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="mcu2_hcu_rsv_5">
+<conflicts>0</conflicts>
+<bitfield start="12" bits="4" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="0.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ReMotOvrSpdWarn">
+<conflicts>0</conflicts>
+<bitfield start="11" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="Mcu2OvrVltgWarn">
+<conflicts>0</conflicts>
+<bitfield start="10" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ReMotOvrHeatWarn">
+<conflicts>0</conflicts>
+<bitfield start="9" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="Mcu2OvrHeatWarn">
+<conflicts>0</conflicts>
+<bitfield start="8" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="mcu2_hcu_rsv_4">
+<conflicts>0</conflicts>
+<bitfield start="6" bits="2" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="0.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ReMotOvrSpdFault">
+<conflicts>0</conflicts>
+<bitfield start="5" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="Mcu2OvrCrntFault">
+<conflicts>0</conflicts>
+<bitfield start="4" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="Mcu2OvrVltgFault">
+<conflicts>0</conflicts>
+<bitfield start="3" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ReMotArmShrtFault">
+<conflicts>0</conflicts>
+<bitfield start="2" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ReMotOvrHeatFault">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="Mcu2OvrHeatFault">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="Motor2ControlReport">
+<id extended="0">1796</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>8</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="mcu2_hcu_rsv_3">
+<conflicts>0</conflicts>
+<bitfield start="63" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="0.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ReMotCtrlModAct">
+<conflicts>0</conflicts>
+<bitfield start="62" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ReMotCrntAct">
+<conflicts>0</conflicts>
+<bitfield start="48" bits="14" order="0" type="1"/>
+<linear_scaling factor="1.000000e-001" offset="-8.192000e+002" max="8.191000e+002" min="-8.192000e+002" default="0.000000e+000" unit="A"/>
+<comment></comment>
+</channel>
+<channel name="ReMotPwrAct">
+<conflicts>0</conflicts>
+<bitfield start="32" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-001" offset="-3.276800e+003" max="3.276700e+003" min="-3.276800e+003" default="0.000000e+000" unit="kW"/>
+<comment></comment>
+</channel>
+<channel name="ReMotTqAct">
+<conflicts>0</conflicts>
+<bitfield start="16" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-001" offset="-3.276800e+003" max="3.276700e+003" min="-3.276800e+003" default="0.000000e+000" unit="Nm"/>
+<comment></comment>
+</channel>
+<channel name="ReMotSpdAct">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="16" order="0" type="1"/>
+<linear_scaling factor="5.000000e-001" offset="-1.638400e+004" max="1.638350e+004" min="-1.638400e+004" default="0.000000e+000" unit="rpm"/>
+<comment></comment>
+</channel>
+</message>
+<message name="MCU2CANStatus">
+<id extended="0">1797</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>1</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="mcu2_hcu_rsv_2">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="7" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="0.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="Mcu2CanTrsmSts">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="MCU2StateReport">
+<id extended="0">1793</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>1</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="mcu2_hcu_rsv_1">
+<conflicts>0</conflicts>
+<bitfield start="3" bits="5" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="Mcu2FaultSts">
+<conflicts>0</conflicts>
+<bitfield start="2" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="Mcu2WarnSts">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="Mcu2OperSts">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="MCUMotor1Temperature">
+<id extended="0">1803</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>4</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="Mcu1Tmp">
+<conflicts>0</conflicts>
+<bitfield start="16" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="-3.276800e+004" max="3.276700e+004" min="-3.276800e+004" default="0.000000e+000" unit="C"/>
+<comment></comment>
+</channel>
+<channel name="FrntMotTmp">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="-3.276800e+004" max="3.276700e+004" min="-3.276800e+004" default="0.000000e+000" unit="C"/>
+<comment></comment>
+</channel>
+</message>
+<message name="Motor1TorqueReport">
+<id extended="0">1798</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>8</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="Mcu1InpCrnt">
+<conflicts>0</conflicts>
+<bitfield start="48" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-001" offset="-3.276800e+003" max="3.276800e+003" min="-3.276800e+003" default="0.000000e+000" unit="A"/>
+<comment></comment>
+</channel>
+<channel name="Mcu1InpVltg">
+<conflicts>0</conflicts>
+<bitfield start="32" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-001" offset="0.000000e+000" max="6.553500e+003" min="0.000000e+000" default="0.000000e+000" unit="V"/>
+<comment></comment>
+</channel>
+<channel name="FrntMotGenTqLim">
+<conflicts>0</conflicts>
+<bitfield start="16" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-001" offset="-3.276800e+003" max="3.276700e+003" min="-3.276800e+003" default="0.000000e+000" unit="Nm"/>
+<comment></comment>
+</channel>
+<channel name="FrntMotMotTqLim">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-001" offset="-3.276800e+003" max="3.276700e+003" min="-3.276800e+003" default="0.000000e+000" unit="Nm"/>
+<comment></comment>
+</channel>
+</message>
+<message name="MCUMotor1FaultReport">
+<id extended="0">1801</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>2</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="mcu1_hcu_rsv_5">
+<conflicts>0</conflicts>
+<bitfield start="12" bits="4" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="0.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="FrntMotOvrSpdWarn">
+<conflicts>0</conflicts>
+<bitfield start="11" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="Mcu1OvrVltgWarn">
+<conflicts>0</conflicts>
+<bitfield start="10" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="FrntMotOvrHeatWarn">
+<conflicts>0</conflicts>
+<bitfield start="9" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="Mcu1OvrHeatWarn">
+<conflicts>0</conflicts>
+<bitfield start="8" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="mcu1_hcu_rsv_4">
+<conflicts>0</conflicts>
+<bitfield start="6" bits="2" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="0.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="FrntMotOvrSpdFault">
+<conflicts>0</conflicts>
+<bitfield start="5" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="Mcu1OvrCrntFault">
+<conflicts>0</conflicts>
+<bitfield start="4" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="Mcu1OvrVltgFault">
+<conflicts>0</conflicts>
+<bitfield start="3" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="FrntMotArmShrtFault">
+<conflicts>0</conflicts>
+<bitfield start="2" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="FrntMotOvrHeatFault">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="Mcu1OvrHeatFault">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="Motor1ControlReport">
+<id extended="0">1795</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>8</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="mcu1_hcu_rsv_3">
+<conflicts>0</conflicts>
+<bitfield start="63" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="0.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="FrntMotCtrlModAct">
+<conflicts>0</conflicts>
+<bitfield start="62" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="FrntMotCrntAct">
+<conflicts>0</conflicts>
+<bitfield start="48" bits="14" order="0" type="1"/>
+<linear_scaling factor="1.000000e-001" offset="-8.192000e+002" max="8.191000e+002" min="-8.192000e+002" default="0.000000e+000" unit="A"/>
+<comment></comment>
+</channel>
+<channel name="FrntMotPwrAct">
+<conflicts>0</conflicts>
+<bitfield start="32" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-001" offset="-3.276800e+003" max="3.276700e+003" min="-3.276800e+003" default="0.000000e+000" unit="kW"/>
+<comment></comment>
+</channel>
+<channel name="FrntMotTqAct">
+<conflicts>0</conflicts>
+<bitfield start="16" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-001" offset="-3.276800e+003" max="3.276700e+003" min="-3.276800e+003" default="0.000000e+000" unit="Nm"/>
+<comment></comment>
+</channel>
+<channel name="FrntMotSpdAct">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="16" order="0" type="1"/>
+<linear_scaling factor="5.000000e-001" offset="-1.638400e+004" max="1.638350e+004" min="-1.638400e+004" default="0.000000e+000" unit="rpm"/>
+<comment></comment>
+</channel>
+</message>
+<message name="MCU1CANStatus">
+<id extended="0">1794</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>1</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="mcu1_hcu_rsv_2">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="7" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="0.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="Mcu1CanTrsmSts">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="MCU1StateReport">
+<id extended="0">1792</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>1</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="mcu1_hcu_rsv_1">
+<conflicts>0</conflicts>
+<bitfield start="3" bits="5" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="Mcu1FaultSts">
+<conflicts>0</conflicts>
+<bitfield start="2" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="Mcu1WarnSts">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="Mcu1OperSts">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="BMS_S07">
+<id extended="0">1320</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>1</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="bms_hcu_rsv_7">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="7" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="0.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="BmsCanTrsmSts">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="BMS_S06">
+<id extended="0">1321</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>1</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="bms_hcu_rsv_6">
+<conflicts>0</conflicts>
+<bitfield start="2" bits="6" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="0.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="BmsFaultSts">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="BmsWarnSts">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="BMS_S05">
+<id extended="0">1332</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>1</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="bms_hcu_rsv_5">
+<conflicts>0</conflicts>
+<bitfield start="3" bits="5" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="0.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatPreRlySts">
+<conflicts>0</conflicts>
+<bitfield start="2" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatMaiRlyPlusSts">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatMaiRlyMinusSts">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="BMS_S04">
+<id extended="0">1331</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>4</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="bms_hcu_rsv_4">
+<conflicts>0</conflicts>
+<bitfield start="30" bits="2" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="0.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatHvilFailFault">
+<conflicts>0</conflicts>
+<bitfield start="29" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatVltgSensFailFault">
+<conflicts>0</conflicts>
+<bitfield start="28" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatCrntSensFailFault">
+<conflicts>0</conflicts>
+<bitfield start="27" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatTmpSensFailFault">
+<conflicts>0</conflicts>
+<bitfield start="26" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatCellVltgSensFailFault">
+<conflicts>0</conflicts>
+<bitfield start="25" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatAuxVltgFailFault">
+<conflicts>0</conflicts>
+<bitfield start="24" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatIsoltnFault">
+<conflicts>0</conflicts>
+<bitfield start="23" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatOvrSocFault">
+<conflicts>0</conflicts>
+<bitfield start="22" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatMaiRlyPlusWeldFault">
+<conflicts>0</conflicts>
+<bitfield start="21" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatMaiRlyPlusCloseFailFault">
+<conflicts>0</conflicts>
+<bitfield start="20" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatPrechrgFailFault">
+<conflicts>0</conflicts>
+<bitfield start="19" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatPreRlyWeldFault">
+<conflicts>0</conflicts>
+<bitfield start="18" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatRlyWeldFault">
+<conflicts>0</conflicts>
+<bitfield start="17" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="BmsCanBusErrFault">
+<conflicts>0</conflicts>
+<bitfield start="16" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatOvrTmpFault">
+<conflicts>0</conflicts>
+<bitfield start="15" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatOvrTmpWarn">
+<conflicts>0</conflicts>
+<bitfield start="14" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatOvrChrgPwrFault">
+<conflicts>0</conflicts>
+<bitfield start="13" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatOvrChrgPwrWarn">
+<conflicts>0</conflicts>
+<bitfield start="12" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatOvrDchrgPwrFault">
+<conflicts>0</conflicts>
+<bitfield start="11" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatOvrDchrgPwrWarn">
+<conflicts>0</conflicts>
+<bitfield start="10" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatCellVltgDevFault">
+<conflicts>0</conflicts>
+<bitfield start="9" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatCellVltgDevWarn">
+<conflicts>0</conflicts>
+<bitfield start="8" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatCellOvrVltgFault">
+<conflicts>0</conflicts>
+<bitfield start="7" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatCellOvrVltgWarn">
+<conflicts>0</conflicts>
+<bitfield start="6" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatCellUndrVltgFault">
+<conflicts>0</conflicts>
+<bitfield start="5" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatCellUndrVltgWarn">
+<conflicts>0</conflicts>
+<bitfield start="4" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatOvrVltgFault">
+<conflicts>0</conflicts>
+<bitfield start="3" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatOvrVltgWarn">
+<conflicts>0</conflicts>
+<bitfield start="2" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatUndrVltgFault">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatUndrVltgWarn">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="BMS_OBC">
+<id extended="0">1345</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>8</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="obc_hcu_rsv_2">
+<conflicts>0</conflicts>
+<bitfield start="59" bits="5" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="0.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ObcFaultSts">
+<conflicts>0</conflicts>
+<bitfield start="58" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ObcWarnSts">
+<conflicts>0</conflicts>
+<bitfield start="57" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ObcRdySts">
+<conflicts>0</conflicts>
+<bitfield start="56" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ObcCutoffCrnt">
+<conflicts>0</conflicts>
+<bitfield start="40" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-002" offset="0.000000e+000" max="6.553500e+002" min="0.000000e+000" default="0.000000e+000" unit="A"/>
+<comment></comment>
+</channel>
+<channel name="ObcTrgtVltg">
+<conflicts>0</conflicts>
+<bitfield start="24" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-002" offset="0.000000e+000" max="6.553500e+002" min="0.000000e+000" default="0.000000e+000" unit="V"/>
+<comment></comment>
+</channel>
+<channel name="ObcCrnt">
+<conflicts>0</conflicts>
+<bitfield start="8" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-002" offset="0.000000e+000" max="6.553500e+002" min="0.000000e+000" default="0.000000e+000" unit="A"/>
+<comment></comment>
+</channel>
+<channel name="obc_hcu_rsv_1">
+<conflicts>0</conflicts>
+<bitfield start="2" bits="6" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="0.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ObcModCode">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="2" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="3.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="BMS_S03">
+<id extended="0">1330</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>8</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="bms_hcu_rsv_3">
+<conflicts>0</conflicts>
+<bitfield start="60" bits="4" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="0.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatPwrDchrgMaxCont">
+<conflicts>0</conflicts>
+<bitfield start="50" bits="10" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+003" min="0.000000e+000" default="0.000000e+000" unit="KW"/>
+<comment></comment>
+</channel>
+<channel name="HvBatPwrChrgMaxCont">
+<conflicts>0</conflicts>
+<bitfield start="40" bits="10" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+003" min="0.000000e+000" default="0.000000e+000" unit="KW"/>
+<comment></comment>
+</channel>
+<channel name="HvBatPwrDchrgMax30s">
+<conflicts>0</conflicts>
+<bitfield start="30" bits="10" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+003" min="0.000000e+000" default="0.000000e+000" unit="KW"/>
+<comment></comment>
+</channel>
+<channel name="HvBatPwrChrgMax30s">
+<conflicts>0</conflicts>
+<bitfield start="20" bits="10" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+003" min="0.000000e+000" default="0.000000e+000" unit="KW"/>
+<comment></comment>
+</channel>
+<channel name="HvBatPwrDchrgMax10s">
+<conflicts>0</conflicts>
+<bitfield start="10" bits="10" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+003" min="0.000000e+000" default="0.000000e+000" unit="KW"/>
+<comment></comment>
+</channel>
+<channel name="HvBatPwrChrgMax10s">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="10" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+003" min="0.000000e+000" default="0.000000e+000" unit="KW"/>
+<comment></comment>
+</channel>
+</message>
+<message name="BMS_S02">
+<id extended="0">1329</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>8</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="bms_hcu_rsv_2">
+<conflicts>0</conflicts>
+<bitfield start="44" bits="20" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="0.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatCellVltgMin">
+<conflicts>0</conflicts>
+<bitfield start="34" bits="10" order="0" type="1"/>
+<linear_scaling factor="5.000000e-003" offset="0.000000e+000" max="5.000000e+000" min="0.000000e+000" default="0.000000e+000" unit="V"/>
+<comment></comment>
+</channel>
+<channel name="HvBatCellVltgMax">
+<conflicts>0</conflicts>
+<bitfield start="24" bits="10" order="0" type="1"/>
+<linear_scaling factor="5.000000e-003" offset="0.000000e+000" max="5.000000e+000" min="0.000000e+000" default="0.000000e+000" unit="V"/>
+<comment></comment>
+</channel>
+<channel name="HvBatTmpMin">
+<conflicts>0</conflicts>
+<bitfield start="16" bits="8" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="-1.280000e+002" max="1.270000e+002" min="-1.280000e+002" default="0.000000e+000" unit="℃"/>
+<comment></comment>
+</channel>
+<channel name="HvBatTmpMax">
+<conflicts>0</conflicts>
+<bitfield start="8" bits="8" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="-1.280000e+002" max="1.270000e+002" min="-1.280000e+002" default="0.000000e+000" unit="℃"/>
+<comment></comment>
+</channel>
+<channel name="HvBatTmpAvg">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="8" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="-1.280000e+002" max="1.270000e+002" min="-1.280000e+002" default="0.000000e+000" unit="℃"/>
+<comment></comment>
+</channel>
+</message>
+<message name="BMS_S01">
+<id extended="0">1328</id>
+<dbc>C:\Users\owner\Desktop\HMHPS_CAN\HMHPS2_VehMainCan_111213.dbc</dbc>
+<conflicts>0</conflicts>
+<bytes>8</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="bms_hcu_rsv_1">
+<conflicts>0</conflicts>
+<bitfield start="55" bits="9" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="0.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatChrgMod">
+<conflicts>0</conflicts>
+<bitfield start="53" bits="2" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="3.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatWakeupMod">
+<conflicts>0</conflicts>
+<bitfield start="52" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatFan2Sts">
+<conflicts>0</conflicts>
+<bitfield start="51" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatFan1Sts">
+<conflicts>0</conflicts>
+<bitfield start="50" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatContactSts">
+<conflicts>0</conflicts>
+<bitfield start="48" bits="2" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="3.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="HvBatSoc">
+<conflicts>0</conflicts>
+<bitfield start="32" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-001" offset="0.000000e+000" max="1.000000e+002" min="0.000000e+000" default="0.000000e+000" unit="%"/>
+<comment></comment>
+</channel>
+<channel name="HvBatVltgAct">
+<conflicts>0</conflicts>
+<bitfield start="16" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-001" offset="0.000000e+000" max="1.000000e+003" min="0.000000e+000" default="0.000000e+000" unit="V"/>
+<comment></comment>
+</channel>
+<channel name="HvBatCrntAct">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-001" offset="-5.000000e+002" max="5.000000e+002" min="-5.000000e+002" default="0.000000e+000" unit="A"/>
+<comment></comment>
+</channel>
+</message>
+<message name="SCUDriverSts">
+<id extended="0">0</id>
+<dbc></dbc>
+<conflicts>0</conflicts>
+<bytes>1</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="CPUHearBit">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment>SCU DSP Heart Bit Status , 1: Good 0: Fault</comment>
+</channel>
+<channel name="rsv">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="7" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+002" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="TjMon_SCU1">
+<id extended="0">3</id>
+<dbc></dbc>
+<conflicts>0</conflicts>
+<bytes>3</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="ScuIBitReq">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ScuStrEngCmd">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ScuStrAngCmd">
+<conflicts>0</conflicts>
+<bitfield start="2" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.520000e-003" offset="-5.000000e+001" max="4.961320e+001" min="-5.000000e+001" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="Flcc2ScuWowSts">
+<conflicts>0</conflicts>
+<bitfield start="18" bits="2" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="3.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="FlccModeSts">
+<conflicts>0</conflicts>
+<bitfield start="20" bits="2" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="3.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="FlccHeartBitSts">
+<conflicts>0</conflicts>
+<bitfield start="22" bits="2" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="3.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+</nican_config>

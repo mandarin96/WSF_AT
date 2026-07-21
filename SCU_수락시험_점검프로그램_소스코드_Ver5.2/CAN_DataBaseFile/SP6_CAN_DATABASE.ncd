@@ -1,0 +1,589 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<nican_config version="2.0">
+<min_version nican="2.2"></min_version>
+<saved>6/2/2014,14:41</saved>
+<message name="DevMode_STATUS">
+<id extended="0">435</id>
+<dbc>C:\Users\owner\Desktop\SP6_CAN_ESICD_140602.ncd</dbc>
+<conflicts>0</conflicts>
+<bytes>8</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="ScuDcLink28VSts">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ScuE2ConSts">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ScuJ1ConSts">
+<conflicts>0</conflicts>
+<bitfield start="2" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ScuMasterSlaveSel0">
+<conflicts>0</conflicts>
+<bitfield start="3" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ScuMasterSlaveSel1">
+<conflicts>0</conflicts>
+<bitfield start="4" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ScuDSPASyncClkSts">
+<conflicts>0</conflicts>
+<bitfield start="5" bits="2" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="3.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ScuDSPBSyncClkSts">
+<conflicts>0</conflicts>
+<bitfield start="7" bits="2" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="3.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ScuBrakeCmd">
+<conflicts>0</conflicts>
+<bitfield start="9" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ScuDriver60_120CmdEch">
+<conflicts>0</conflicts>
+<bitfield start="10" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ScuDriverBrakeCmdEch">
+<conflicts>0</conflicts>
+<bitfield start="11" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ScuDriverDisableCmdEch">
+<conflicts>0</conflicts>
+<bitfield start="12" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ScuDriveCurrentCmdEch">
+<conflicts>0</conflicts>
+<bitfield start="13" bits="12" order="0" type="1"/>
+<linear_scaling factor="1.464800e-002" offset="-3.000000e+001" max="2.998356e+001" min="-3.000000e+001" default="0.000000e+000" unit="A"/>
+<comment></comment>
+</channel>
+<channel name="DevModeStsReserved">
+<conflicts>0</conflicts>
+<bitfield start="25" bits="7" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.500000e+001" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ScuMotorSpdAct">
+<conflicts>0</conflicts>
+<bitfield start="32" bits="16" order="0" type="1"/>
+<linear_scaling factor="2.140000e-001" offset="-7.000000e+003" max="7.024490e+003" min="-7.000000e+003" default="0.000000e+000" unit="rpm"/>
+<comment></comment>
+</channel>
+<channel name="ScuMotorSpdCmdEch">
+<conflicts>0</conflicts>
+<bitfield start="48" bits="16" order="0" type="1"/>
+<linear_scaling factor="2.140000e-001" offset="-7.000000e+003" max="7.024490e+003" min="-7.000000e+003" default="0.000000e+000" unit="rpm"/>
+<comment></comment>
+</channel>
+</message>
+<message name="SCU_FLCC_STATUS_1_2">
+<id extended="0">433</id>
+<dbc>C:\Users\owner\Desktop\SP6_CAN_ESICD_140602.ncd</dbc>
+<conflicts>0</conflicts>
+<bytes>8</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="Steering_POS">
+<conflicts>0</conflicts>
+<bitfield start="16" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.520000e-003" offset="-5.000000e+001" max="4.961320e+001" min="-5.000000e+001" default="0.000000e+000" unit="deg"/>
+<comment></comment>
+</channel>
+<channel name="Steering_CMD_Echo">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.520000e-003" offset="-5.000000e+001" max="4.961320e+001" min="-5.000000e+001" default="0.000000e+000" unit="deg"/>
+<comment></comment>
+</channel>
+<channel name="Steering_Actuator_Current">
+<conflicts>0</conflicts>
+<bitfield start="32" bits="12" order="0" type="1"/>
+<linear_scaling factor="1.464800e-002" offset="-3.000000e+001" max="2.998356e+001" min="-3.000000e+001" default="0.000000e+000" unit="A"/>
+<comment></comment>
+</channel>
+<channel name="Steering_Actuator_CurrentReserved">
+<conflicts>0</conflicts>
+<bitfield start="44" bits="4" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.500000e+001" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="Steering_Engage_Status">
+<conflicts>0</conflicts>
+<bitfield start="48" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.500000e+001" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment>BIT [09:08] =Engage/Disengage CMD Echo
+BIT [01:00] =Engage/Disengage Status
+
+[1:0] = Disengage
+[0:1] = Engage</comment>
+</channel>
+</message>
+<message name="DevMode_CMD1">
+<id extended="0">417</id>
+<dbc>C:\Users\owner\Desktop\SP6_CAN_ESICD_140602.ncd</dbc>
+<conflicts>0</conflicts>
+<bytes>8</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="TestMode">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="2" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="3.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ScuSpdCtrlOutputMax">
+<conflicts>0</conflicts>
+<bitfield start="2" bits="12" order="0" type="1"/>
+<linear_scaling factor="1.464800e-002" offset="-3.000000e+001" max="2.998356e+001" min="-3.000000e+001" default="0.000000e+000" unit="A"/>
+<comment></comment>
+</channel>
+<channel name="ScuSpdCtrlOutputMin">
+<conflicts>0</conflicts>
+<bitfield start="14" bits="12" order="0" type="1"/>
+<linear_scaling factor="1.464800e-002" offset="-3.000000e+001" max="2.998356e+001" min="-3.000000e+001" default="0.000000e+000" unit="A"/>
+<comment></comment>
+</channel>
+<channel name="ScuPosCtrlOutputMax">
+<conflicts>0</conflicts>
+<bitfield start="26" bits="16" order="0" type="1"/>
+<linear_scaling factor="2.140000e-001" offset="-7.000000e+003" max="7.024490e+003" min="-7.000000e+003" default="0.000000e+000" unit="rpm"/>
+<comment></comment>
+</channel>
+<channel name="ScuPosCtrlOutputMin">
+<conflicts>0</conflicts>
+<bitfield start="42" bits="16" order="0" type="1"/>
+<linear_scaling factor="2.140000e-001" offset="-7.000000e+003" max="7.024490e+003" min="-7.000000e+003" default="0.000000e+000" unit="rpm"/>
+<comment></comment>
+</channel>
+<channel name="ScuDrive60_120Cmd">
+<conflicts>0</conflicts>
+<bitfield start="58" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ScuDriveBrakeCmd">
+<conflicts>0</conflicts>
+<bitfield start="59" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ScuDriveDisableCmd">
+<conflicts>0</conflicts>
+<bitfield start="60" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="DevMode1_Reserved">
+<conflicts>0</conflicts>
+<bitfield start="61" bits="3" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="7.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="DevMode_CMD2">
+<id extended="0">418</id>
+<dbc>C:\Users\owner\Desktop\SP6_CAN_ESICD_140602.ncd</dbc>
+<conflicts>0</conflicts>
+<bytes>8</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="ScuPosGainKp">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-002" offset="-3.276800e+002" max="3.276700e+002" min="-3.276800e+002" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ScuPosGainKi">
+<conflicts>0</conflicts>
+<bitfield start="16" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-002" offset="-3.276800e+002" max="3.276700e+002" min="-3.276800e+002" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ScuPosGainKd">
+<conflicts>0</conflicts>
+<bitfield start="32" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-002" offset="-3.276800e+002" max="3.276700e+002" min="-3.276800e+002" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ScuMotorSpdCmd">
+<conflicts>0</conflicts>
+<bitfield start="48" bits="16" order="0" type="1"/>
+<linear_scaling factor="2.140000e-001" offset="-7.000000e+003" max="7.024490e+003" min="-7.000000e+003" default="0.000000e+000" unit="rpm"/>
+<comment></comment>
+</channel>
+</message>
+<message name="DevMode_CMD3">
+<id extended="0">419</id>
+<dbc>C:\Users\owner\Desktop\SP6_CAN_ESICD_140602.ncd</dbc>
+<conflicts>0</conflicts>
+<bytes>8</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="ScuSpdGainKp">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-002" offset="-3.276800e+002" max="3.276700e+002" min="-3.276800e+002" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ScuSpdGainKi">
+<conflicts>0</conflicts>
+<bitfield start="16" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-002" offset="-3.276800e+002" max="3.276700e+002" min="-3.276800e+002" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ScuSpdGainKd">
+<conflicts>0</conflicts>
+<bitfield start="32" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e-002" offset="-3.276800e+002" max="3.276700e+002" min="-3.276800e+002" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="ScuDriveCurrentCmd">
+<conflicts>0</conflicts>
+<bitfield start="48" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.464800e-002" offset="-3.000000e+001" max="2.998356e+001" min="-3.000000e+001" default="0.000000e+000" unit="A"/>
+<comment></comment>
+</channel>
+</message>
+<message name="FLCC_SCU_CMD">
+<id extended="0">416</id>
+<dbc>C:\Users\owner\Desktop\SP6_CAN_ESICD_140602.ncd</dbc>
+<conflicts>0</conflicts>
+<bytes>7</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="IBITREQ">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="Steering Engage_CMD">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="Steering_CMD">
+<conflicts>0</conflicts>
+<bitfield start="2" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.520000e-003" offset="-5.000000e+001" max="4.961320e+001" min="-5.000000e+001" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="SYSTEM_MODE">
+<conflicts>0</conflicts>
+<bitfield start="21" bits="3" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="7.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment>[1:0:0] = 착륙모드, [0:1:1] = 임무모드, [0:1:0] = 이륙모드 
+[0:0:1] = 지상모드, others=Not available</comment>
+</channel>
+<channel name="FLCC_Heartbeat">
+<conflicts>0</conflicts>
+<bitfield start="40" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="6.553500e+004" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment>MSB, BIT [15:00] = Heartbeat 
+Heartbeat : 0에서 시작, Time frame 당 1씩 증가
+(IBIT 모드 제외 )
+OFP 모드 실행 시점 부터 계수(count)</comment>
+</channel>
+<channel name="WOWStatus">
+<conflicts>0</conflicts>
+<bitfield start="18" bits="3" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="7.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment>D02 = Left MLG WOW 
+D01 = Right MLG WOW
+D00 = NLG WOW
+
+0 = Off Ground, 1= On Ground</comment>
+</channel>
+<channel name="AirCraft_Ground_Speed">
+<conflicts>0</conflicts>
+<bitfield start="24" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="1.000000e-001" max="5.000000e+002" min="0.000000e+000" default="0.000000e+000" unit="km/h"/>
+<comment>INS/GPS 출력 데이터 기준
+
+LSB, 0.1
+MSB, 3276.8</comment>
+</channel>
+</message>
+<message name="SCU_FLCC_STATUS_1_1">
+<id extended="0">432</id>
+<dbc></dbc>
+<conflicts>0</conflicts>
+<bytes>5</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="CBITPrimaryCPUFalult">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment>0=Good, 1= Fault</comment>
+</channel>
+<channel name="CBITPrimaryMemoryFalult">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment>0=Good, 1= Fault</comment>
+</channel>
+<channel name="CBITPrimary1553bChFalult">
+<conflicts>0</conflicts>
+<bitfield start="2" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment>0=Good, 1= Fault</comment>
+</channel>
+<channel name="CBITSecondaryCPUFalult">
+<conflicts>0</conflicts>
+<bitfield start="3" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="CBITSecondaryMemoryFalult">
+<conflicts>0</conflicts>
+<bitfield start="4" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="CBITSecondary1553bChFalult">
+<conflicts>0</conflicts>
+<bitfield start="5" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="CBITActiveChannel">
+<conflicts>0</conflicts>
+<bitfield start="6" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="CBITCcdlCheck">
+<conflicts>0</conflicts>
+<bitfield start="7" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="CBITPowerCheck">
+<conflicts>0</conflicts>
+<bitfield start="8" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="CBITResult">
+<conflicts>0</conflicts>
+<bitfield start="9" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="CBITHealthy">
+<conflicts>0</conflicts>
+<bitfield start="10" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment>CBIT, IBIT result 종합 판정   /   
+0=Good, 1= Fault</comment>
+</channel>
+<channel name="CBITMotorCoilFault">
+<conflicts>0</conflicts>
+<bitfield start="11" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="CBITHallSensorFault">
+<conflicts>0</conflicts>
+<bitfield start="12" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="CBITRvdtFault">
+<conflicts>0</conflicts>
+<bitfield start="13" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="CBITResolverFault">
+<conflicts>0</conflicts>
+<bitfield start="14" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="CBITCurrentSensorFault">
+<conflicts>0</conflicts>
+<bitfield start="15" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="WOW_Echo">
+<conflicts>0</conflicts>
+<bitfield start="16" bits="3" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="7.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment>D02 = Left MLG WOW 
+D01= Right MLG WOW
+D00 = NLG WOW
+
+0 = Off Ground, 1= On Ground</comment>
+</channel>
+<channel name="WOW_EchoReserved">
+<conflicts>0</conflicts>
+<bitfield start="19" bits="5" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="3.100000e+001" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="Heartbeat">
+<conflicts>0</conflicts>
+<bitfield start="24" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="6.553500e+004" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment>MSB, BIT [15:00] = Heartbeat 
+Heartbeat : 0에서 시작, Time frame 당 1씩 증가
+(IBIT 모드 제외 TBD)
+LSCU 정상 운용 모드 실행 시점 부터 계수(count)</comment>
+</channel>
+</message>
+<message name="SCU_FLCC_STATUS_2">
+<id extended="0">434</id>
+<dbc></dbc>
+<conflicts>0</conflicts>
+<bytes>8</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="IBITPrimaryCPUFalult">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="IBITPrimaryMemoryFalult">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="IBITPrimary1553bChFalult">
+<conflicts>0</conflicts>
+<bitfield start="2" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="IBITSecondaryCPUFalult">
+<conflicts>0</conflicts>
+<bitfield start="3" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="IBITSecondaryMemoryFalult">
+<conflicts>0</conflicts>
+<bitfield start="4" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="IBITSecondary1553bChFalult">
+<conflicts>0</conflicts>
+<bitfield start="5" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="IBITActiveChannel">
+<conflicts>0</conflicts>
+<bitfield start="6" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="IBITCcdlCheck">
+<conflicts>0</conflicts>
+<bitfield start="7" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="IBITPowerCheck">
+<conflicts>0</conflicts>
+<bitfield start="8" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="IBITResult">
+<conflicts>0</conflicts>
+<bitfield start="9" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="IBITProcessSts">
+<conflicts>0</conflicts>
+<bitfield start="10" bits="2" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="3.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment>[0:0]=N/A, [0:1]=IBIT 진행중, [1:0]=IBIT 완료, [1:1]=IBIT 실패</comment>
+</channel>
+<channel name="IBITMotorCoilFault">
+<conflicts>0</conflicts>
+<bitfield start="12" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="IBITHallSensorFault">
+<conflicts>0</conflicts>
+<bitfield start="13" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="IBITRvdtFault">
+<conflicts>0</conflicts>
+<bitfield start="14" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="IBITResolverFault">
+<conflicts>0</conflicts>
+<bitfield start="15" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="IBITCurrentSensorFault">
+<conflicts>0</conflicts>
+<bitfield start="16" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="IBITReserved">
+<conflicts>0</conflicts>
+<bitfield start="17" bits="15" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="3.276700e+004" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="SoftwareVerHighWord">
+<conflicts>0</conflicts>
+<bitfield start="32" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="6.553500e+004" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment>BIT[15:08] = Device ID
+SCU = 0x28
+
+BIT[07:00] = Major Version</comment>
+</channel>
+<channel name="SoftwareVerLowWord">
+<conflicts>0</conflicts>
+<bitfield start="48" bits="16" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="6.553500e+004" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment>BIT[15:08] = Minor Version
+
+BIT[07:00] = Build Number</comment>
+</channel>
+</message>
+</nican_config>

@@ -1,0 +1,521 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<nican_config version="2.0">
+<min_version nican="2.2"></min_version>
+<saved>9/15/2015,10:19</saved>
+<message name="LSCU_STATUS0">
+<id extended="0">432</id>
+<dbc>D:\___LSCU\2. LABVIEW\FINAL\CAN Frame to Channel vs 2_2_2\SP5_LSCU_TJ_CAN_V10.ncd</dbc>
+<conflicts>0</conflicts>
+<bytes>7</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="Primary_1553B_FAULT">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="Secondary_1553B_FAULT">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="LC_DSP_HEART_BEAT">
+<conflicts>0</conflicts>
+<bitfield start="2" bits="8" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="2.550000e+002" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="SC_DSP_HEART_BEAT">
+<conflicts>0</conflicts>
+<bitfield start="10" bits="8" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="2.550000e+002" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="BCU_CAN1_FAULT">
+<conflicts>0</conflicts>
+<bitfield start="18" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="BCU_CAN2_FAULT">
+<conflicts>0</conflicts>
+<bitfield start="19" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="TJ_Steering_Engage_CMD_Echo">
+<conflicts>0</conflicts>
+<bitfield start="20" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="TJ_Steering_Driver_Engage_Status">
+<conflicts>0</conflicts>
+<bitfield start="21" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="TJ_Steering_CMD_Echo">
+<conflicts>0</conflicts>
+<bitfield start="22" bits="13" order="0" type="1"/>
+<linear_scaling factor="1.000000e-002" offset="-3.000000e+001" max="3.000000e+001" min="-3.000000e+001" default="0.000000e+000" unit="deg"/>
+<comment></comment>
+</channel>
+<channel name="TJ_Steering_Position">
+<conflicts>0</conflicts>
+<bitfield start="35" bits="13" order="0" type="1"/>
+<linear_scaling factor="1.000000e-002" offset="-3.000000e+001" max="3.000000e+001" min="-3.000000e+001" default="0.000000e+000" unit="deg"/>
+<comment></comment>
+</channel>
+<channel name="TJ_0x1B0_RESERVED">
+<conflicts>0</conflicts>
+<bitfield start="48" bits="8" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="2.560000e+002" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="LSCU_STATUS1">
+<id extended="0">433</id>
+<dbc>D:\___LSCU\2. LABVIEW\FINAL\CAN Frame to Channel vs 2_2_2\SP5_LSCU_TJ_CAN_V10.ncd</dbc>
+<conflicts>0</conflicts>
+<bytes>8</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="TJ_Steering_Motor_Brake_Status">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="TJ_Steering_Act_Current_Ref">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="12" order="0" type="1"/>
+<linear_scaling factor="1.000000e-002" offset="-2.000000e+001" max="2.000000e+001" min="-2.000000e+001" default="0.000000e+000" unit="A"/>
+<comment></comment>
+</channel>
+<channel name="TJ_Steering_Act_Current">
+<conflicts>0</conflicts>
+<bitfield start="13" bits="12" order="0" type="1"/>
+<linear_scaling factor="1.000000e-002" offset="-2.000000e+001" max="2.000000e+001" min="-2.000000e+001" default="0.000000e+000" unit="A"/>
+<comment></comment>
+</channel>
+<channel name="TJ_Steering_Hall_Sensor_ABC_Value">
+<conflicts>0</conflicts>
+<bitfield start="25" bits="3" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="7.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="TJ_Steering_Motor_Rpm_Ref">
+<conflicts>0</conflicts>
+<bitfield start="28" bits="14" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="-8.000000e+003" max="8.000000e+003" min="-8.000000e+003" default="0.000000e+000" unit="rpm"/>
+<comment></comment>
+</channel>
+<channel name="TJ_Steering_Motor_Rpm_Fdb">
+<conflicts>0</conflicts>
+<bitfield start="42" bits="14" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="-8.000000e+003" max="8.000000e+003" min="-8.000000e+003" default="0.000000e+000" unit="rpm"/>
+<comment></comment>
+</channel>
+<channel name="TJ_0x1B1_RESERVED">
+<conflicts>0</conflicts>
+<bitfield start="56" bits="8" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="2.560000e+002" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="LSCU_STATUS2">
+<id extended="0">434</id>
+<dbc>D:\___LSCU\2. LABVIEW\FINAL\CAN Frame to Channel vs 2_2_2\SP5_LSCU_TJ_CAN_V10.ncd</dbc>
+<conflicts>0</conflicts>
+<bytes>8</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="TJ_NLG_Driver_Engage_Status">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="TJ_NLG_Motor_Brake_Status">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="TJ_NLG_Clutch_Control_Value">
+<conflicts>0</conflicts>
+<bitfield start="2" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="TJ_NLG_Driver_Current_Ref">
+<conflicts>0</conflicts>
+<bitfield start="3" bits="12" order="0" type="1"/>
+<linear_scaling factor="1.000000e-002" offset="-2.000000e+001" max="2.000000e+001" min="-2.000000e+001" default="0.000000e+000" unit="A"/>
+<comment></comment>
+</channel>
+<channel name="TJ_NLG_Driver_Current">
+<conflicts>0</conflicts>
+<bitfield start="15" bits="12" order="0" type="1"/>
+<linear_scaling factor="1.000000e-002" offset="-2.000000e+001" max="2.000000e+001" min="-2.000000e+001" default="0.000000e+000" unit="A"/>
+<comment></comment>
+</channel>
+<channel name="TJ_NLG_Hall_Sensor_ABC_Value">
+<conflicts>0</conflicts>
+<bitfield start="27" bits="3" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="7.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="TJ_NLG_Motor_Rpm_Ref">
+<conflicts>0</conflicts>
+<bitfield start="30" bits="14" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="-8.000000e+003" max="8.000000e+003" min="-8.000000e+003" default="0.000000e+000" unit="rpm"/>
+<comment></comment>
+</channel>
+<channel name="TJ_NLG_Motor_Rpm_Fdb">
+<conflicts>0</conflicts>
+<bitfield start="44" bits="14" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="-8.000000e+003" max="8.000000e+003" min="-8.000000e+003" default="0.000000e+000" unit="rpm"/>
+<comment></comment>
+</channel>
+<channel name="TJ_0x1B2_RESERVED">
+<conflicts>0</conflicts>
+<bitfield start="58" bits="6" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="6.300000e+001" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="LSCU_STATUS3">
+<id extended="0">435</id>
+<dbc>D:\___LSCU\2. LABVIEW\FINAL\CAN Frame to Channel vs 2_2_2\SP5_LSCU_TJ_CAN_V10.ncd</dbc>
+<conflicts>0</conflicts>
+<bytes>8</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="TJ_LMLG_Driver_Engage_Status">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="TJ_LMLG_Motor_Brake_Status">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="TJ_LMLG_Clutch_Control_Value">
+<conflicts>0</conflicts>
+<bitfield start="2" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="TJ_LMLG_Driver_Current_Ref">
+<conflicts>0</conflicts>
+<bitfield start="3" bits="12" order="0" type="1"/>
+<linear_scaling factor="1.000000e-002" offset="-2.000000e+001" max="2.000000e+001" min="-2.000000e+001" default="0.000000e+000" unit="A"/>
+<comment></comment>
+</channel>
+<channel name="TJ_LMLG_Driver_Current">
+<conflicts>0</conflicts>
+<bitfield start="15" bits="12" order="0" type="1"/>
+<linear_scaling factor="1.000000e-002" offset="-2.000000e+001" max="2.000000e+001" min="-2.000000e+001" default="0.000000e+000" unit="A"/>
+<comment></comment>
+</channel>
+<channel name="TJ_LMLG_Hall_Sensor_ABC_Value">
+<conflicts>0</conflicts>
+<bitfield start="27" bits="3" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="7.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="TJ_LMLG_Motor_Rpm_Ref">
+<conflicts>0</conflicts>
+<bitfield start="30" bits="14" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="-8.000000e+003" max="8.000000e+003" min="-8.000000e+003" default="0.000000e+000" unit="rpm"/>
+<comment></comment>
+</channel>
+<channel name="TJ_LMLG_Motor_Rpm_Fdb">
+<conflicts>0</conflicts>
+<bitfield start="44" bits="14" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="-8.000000e+003" max="8.000000e+003" min="-8.000000e+003" default="0.000000e+000" unit="rpm"/>
+<comment></comment>
+</channel>
+<channel name="TJ_0x1B3_RESERVED">
+<conflicts>0</conflicts>
+<bitfield start="58" bits="6" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="6.400000e+001" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="LSCU_STATUS4">
+<id extended="0">436</id>
+<dbc>D:\___LSCU\2. LABVIEW\FINAL\CAN Frame to Channel vs 2_2_2\SP5_LSCU_TJ_CAN_V10.ncd</dbc>
+<conflicts>0</conflicts>
+<bytes>8</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="TJ_RMLG_Driver_Engage_Status">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="TJ_RMLG_Motor_Brake_Status">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="TJ_RMLG_Clutch_Control_Value">
+<conflicts>0</conflicts>
+<bitfield start="2" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="TJ_RMLG_Driver_Current_Ref">
+<conflicts>0</conflicts>
+<bitfield start="3" bits="12" order="0" type="1"/>
+<linear_scaling factor="1.000000e-002" offset="-2.000000e+001" max="2.000000e+001" min="-2.000000e+001" default="0.000000e+000" unit="A"/>
+<comment></comment>
+</channel>
+<channel name="TJ_RMLG_Driver_Current">
+<conflicts>0</conflicts>
+<bitfield start="15" bits="12" order="0" type="1"/>
+<linear_scaling factor="1.000000e-002" offset="-2.000000e+001" max="2.000000e+001" min="-2.000000e+001" default="0.000000e+000" unit="A"/>
+<comment></comment>
+</channel>
+<channel name="TJ_RMLG_Hall_Sensor_ABC_Value">
+<conflicts>0</conflicts>
+<bitfield start="27" bits="3" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="7.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="TJ_RMLG_Motor_Rpm_Ref">
+<conflicts>0</conflicts>
+<bitfield start="30" bits="14" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="-8.000000e+003" max="8.000000e+003" min="-8.000000e+003" default="0.000000e+000" unit="rpm"/>
+<comment></comment>
+</channel>
+<channel name="TJ_RMLG_Motor_Rpm_Fdb">
+<conflicts>0</conflicts>
+<bitfield start="44" bits="14" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="-8.000000e+003" max="8.000000e+003" min="-8.000000e+003" default="0.000000e+000" unit="rpm"/>
+<comment></comment>
+</channel>
+<channel name="TJ_0x1B4_RESERVED">
+<conflicts>0</conflicts>
+<bitfield start="58" bits="6" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="6.400000e+001" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="LSCU_STATUS5">
+<id extended="0">437</id>
+<dbc>D:\___LSCU\2. LABVIEW\FINAL\CAN Frame to Channel vs 2_2_2\SP5_LSCU_TJ_CAN_V10.ncd</dbc>
+<conflicts>0</conflicts>
+<bytes>3</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="NLG_WOW_SW_Value">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="2" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="3.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="LMLG_WOW_SW_Value">
+<conflicts>0</conflicts>
+<bitfield start="2" bits="2" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="3.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="RMLG_WOW_SW_Value">
+<conflicts>0</conflicts>
+<bitfield start="4" bits="2" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="3.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="NLG_UpLock_SW_Value">
+<conflicts>0</conflicts>
+<bitfield start="6" bits="2" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="3.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="LMLG_UpLock_SW_Value">
+<conflicts>0</conflicts>
+<bitfield start="8" bits="2" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="3.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="RMLG_UpLock_SW_Value">
+<conflicts>0</conflicts>
+<bitfield start="10" bits="2" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="3.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="NLG_DownLock_SW_Value">
+<conflicts>0</conflicts>
+<bitfield start="12" bits="2" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="3.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="LMLG_DownLockk_SW_Value">
+<conflicts>0</conflicts>
+<bitfield start="14" bits="2" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="3.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="RMLG_DownLock_SW_Value">
+<conflicts>0</conflicts>
+<bitfield start="16" bits="2" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="3.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="TJ_NLG_Sol_Control_Value">
+<conflicts>0</conflicts>
+<bitfield start="18" bits="2" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="3.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="TJ_LMLG_Sol_Control_Value">
+<conflicts>0</conflicts>
+<bitfield start="20" bits="2" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="3.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="TJ_RMLG_Sol_Control_Value">
+<conflicts>0</conflicts>
+<bitfield start="22" bits="2" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="3.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+</message>
+<message name="TEST UNIT_to_LSCU_CMD0">
+<id extended="0">416</id>
+<dbc>D:\___LSCU\2. LABVIEW\FINAL\CAN Frame to Channel vs 2_2_2\SP5_LSCU_TJ_CAN_V10.ncd</dbc>
+<conflicts>0</conflicts>
+<bytes>8</bytes>
+<interface>-1</interface>
+<comment></comment>
+<channel name="TJ_IBITREQ">
+<conflicts>0</conflicts>
+<bitfield start="0" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment>IBIT 요청 0: Normal, 1: IBIT Request</comment>
+</channel>
+<channel name="TJ_Steering_CMD">
+<conflicts>0</conflicts>
+<bitfield start="37" bits="13" order="0" type="1"/>
+<linear_scaling factor="1.000000e-002" offset="-3.000000e+001" max="3.000000e+001" min="-3.000000e+001" default="0.000000e+000" unit="[deg]"/>
+<comment>조향장치 각도 명령</comment>
+</channel>
+<channel name="TJ_Emergency_Braking_CMD">
+<conflicts>0</conflicts>
+<bitfield start="1" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment>비상 제동장치 통제 명령 0: Normal, 1: Enable</comment>
+</channel>
+<channel name="TJ_Emergency_LG_Down_CMD">
+<conflicts>0</conflicts>
+<bitfield start="2" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment>비상 착륙장치 내림 통제 명령 0: Normal, 1: Enable
+</comment>
+</channel>
+<channel name="TJ_Steering_Engage_CMD">
+<conflicts>0</conflicts>
+<bitfield start="3" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment>조향장치 Engage/Disengage 통제 명령 0: Disengage, 1: Engage
+</comment>
+</channel>
+<channel name="TJ_LG_UpDown_CMD">
+<conflicts>0</conflicts>
+<bitfield start="4" bits="2" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="3.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment>LG Up/Down 통제 명령 10: Up, 01: Down
+</comment>
+</channel>
+<channel name="TJ_Parking_Brake_OnOff_CMD">
+<conflicts>0</conflicts>
+<bitfield start="6" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment>주기제동 통제 명령 0: Parking Brake Off, 1: Parking Brake On
+</comment>
+</channel>
+<channel name="TJ_Left_Brake_CMD">
+<conflicts>0</conflicts>
+<bitfield start="7" bits="15" order="0" type="1"/>
+<linear_scaling factor="1.000000e-002" offset="0.000000e+000" max="1.000000e+002" min="0.000000e+000" default="0.000000e+000" unit="%"/>
+<comment>좌측  브레이크 통제 명령
+</comment>
+</channel>
+<channel name="TJ_Right_Brake_CMD">
+<conflicts>0</conflicts>
+<bitfield start="22" bits="15" order="0" type="1"/>
+<linear_scaling factor="1.000000e-002" offset="0.000000e+000" max="1.000000e+002" min="0.000000e+000" default="0.000000e+000" unit="%"/>
+<comment>우측  브레이크 통제 명령
+</comment>
+</channel>
+<channel name="TJ_NLG_UpDown">
+<conflicts>0</conflicts>
+<bitfield start="53" bits="2" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="3.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment>NLG Up/Down 개별적 통제 명령 10: Up, 01: Down,  TJ_LG_UpDown_CMD 보다 우선순위가 높은 명령
+</comment>
+</channel>
+<channel name="TJ_LMLG_UpDown">
+<conflicts>0</conflicts>
+<bitfield start="55" bits="2" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="3.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment>LMLG Up/Down 개별적 통제 명령 10: Up, 01: Down,  TJ_LG_UpDown_CMD 보다 우선순위가 높은 명령
+</comment>
+</channel>
+<channel name="TJ_RMLG_UpDown">
+<conflicts>0</conflicts>
+<bitfield start="57" bits="2" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="3.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment>RMLG Up/Down 개별적 통제 명령 10: Up, 01: Down,  TJ_LG_UpDown_CMD 보다 우선순위가 높은 명령
+</comment>
+</channel>
+<channel name="TJ_NLG_Sol_OnOff">
+<conflicts>0</conflicts>
+<bitfield start="59" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment>NLG 솔레노이드 명령 0: Off, 1: On,
+</comment>
+</channel>
+<channel name="TJ_LMLG_Sol_OnOff">
+<conflicts>0</conflicts>
+<bitfield start="60" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment></comment>
+</channel>
+<channel name="TJ_RMLG_Sol_OnOff">
+<conflicts>0</conflicts>
+<bitfield start="61" bits="1" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="1.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment>RMLG 솔레노이드 명령 0: Off, 1: On,
+</comment>
+</channel>
+<channel name="TEST_FUNCTION_SELECT">
+<conflicts>0</conflicts>
+<bitfield start="62" bits="2" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="3.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment>점검 모드 선택 
+00: 1553B통신을 이용 LSCU가 작동, CAN 통신 명령은 무시됨
+01: TJ CAN통신을 이용 LSCU 제어 (1553B ESICD와 명령 항목이 동일함)
+10: TJ CAN통신을 이용 솔레노이드(잠금장치 구동) 점검 모드,
+11: TJ CAN통신을 이용 랜딩기어 개별 점검 모드,
+</comment>
+</channel>
+<channel name="TJ_WOW_STATUS">
+<conflicts>0</conflicts>
+<bitfield start="50" bits="3" order="0" type="1"/>
+<linear_scaling factor="1.000000e+000" offset="0.000000e+000" max="7.000000e+000" min="0.000000e+000" default="0.000000e+000" unit=""/>
+<comment>-NLG, LMLG, RMLG WOW</comment>
+</channel>
+</message>
+</nican_config>
